@@ -320,6 +320,82 @@
             "name": "American Council of the Blind",
             "url": "https://www.acb.org/",
             "note": "A national membership and advocacy organization of blind and visually impaired people, with affiliates and chapters across the country."
+          },
+          {
+            "name": "Disability Rights California",
+            "url": "https://www.disabilityrightsca.org",
+            "note": "California's federally designated protection and advocacy organization, with self-advocacy resources and help for people with disabilities."
+          }
+        ]
+      },
+      {
+        "id": "ada-and-accessibility-compliance",
+        "title": "ADA and accessibility compliance",
+        "items": [
+          {
+            "name": "ADA.gov",
+            "url": "https://www.ada.gov",
+            "note": "U.S. Department of Justice guidance on ADA rights and responsibilities, how to file a complaint, and where to ask questions."
+          },
+          {
+            "name": "ADA.gov: State and Local Governments",
+            "url": "https://www.ada.gov/topics/title-ii/",
+            "note": "A starting point for ADA coordinators on access to public programs and services, beyond websites and apps."
+          },
+          {
+            "name": "ADA.gov: Web Accessibility and the ADA",
+            "url": "https://www.ada.gov/resources/web-guidance/",
+            "note": "Justice Department guidance on web accessibility for businesses open to the public and for state and local governments."
+          },
+          {
+            "name": "ADA Title II Web and Mobile App Rule: Fact Sheet",
+            "url": "https://www.ada.gov/resources/2024-03-08-web-rule/",
+            "note": "U.S. Department of Justice summary of WCAG 2.1 Level AA requirements, exceptions, and compliance dates for state and local government websites and mobile apps."
+          },
+          {
+            "name": "ADA National Network",
+            "url": "https://adata.org",
+            "note": "Free information, training, and confidential guidance on the ADA from a federally funded network of regional centers."
+          },
+          {
+            "name": "Pacific ADA Center",
+            "url": "https://adata.org/region/pacific-ada-center/",
+            "note": "The ADA National Network's regional center serving California, with training and technical assistance on the ADA."
+          },
+          {
+            "name": "U.S. Access Board: ADA Accessibility Standards",
+            "url": "https://www.access-board.gov/ada/",
+            "note": "Accessibility standards for buildings and facilities, with guides and technical assistance from the U.S. Access Board."
+          },
+          {
+            "name": "Section508.gov",
+            "url": "https://www.section508.gov",
+            "note": "Federal guidance on buying, building, and testing accessible technology and digital content under Section 508."
+          },
+          {
+            "name": "EEOC: Disability-Related Resources",
+            "url": "https://www.eeoc.gov/eeoc-disability-related-resources",
+            "note": "Federal guidance on disability discrimination and reasonable accommodations at work, from the U.S. Equal Employment Opportunity Commission."
+          },
+          {
+            "name": "California Civil Rights Department: Disability Discrimination",
+            "url": "https://calcivilrights.ca.gov/peoplewithdisabilities/",
+            "note": "California guidance on disability discrimination, including workplace accommodations and equal access to businesses and services."
+          },
+          {
+            "name": "California Commission on Disability Access",
+            "url": "https://www.dgs.ca.gov/CCDA/Resources/Page-Content/California-Commission-on-Disability-Access-Resources-List-Folder/Disability-Access-Compliance-Resources",
+            "note": "California resources on physical access to buildings and facilities, including links to the state's Certified Access Specialist program."
+          },
+          {
+            "name": "California Department of Technology: IT Accessibility",
+            "url": "https://www.cdt.ca.gov/policy/simm/simm-25/",
+            "note": "The state's IT accessibility guide and website certification resources for California state agencies and entities."
+          },
+          {
+            "name": "W3C: Web Content Accessibility Guidelines (WCAG)",
+            "url": "https://www.w3.org/WAI/standards-guidelines/wcag/",
+            "note": "The original source for WCAG, the technical standards for making web content accessible."
           }
         ]
       },
