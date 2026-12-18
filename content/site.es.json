@@ -218,7 +218,7 @@
     }
   ],
   "source_note": "Traducción al español del contenido aprobado en content/site.json. Se conservan los nombres, las credenciales, los datos de contacto, los servicios y los enlaces de las fuentes. Los títulos de las fuentes del artículo se presentan en español y remiten a los documentos originales.",
-  "translation_source_sha256": "f042994d3965648c2db21fd3727a2957c72fd2e5bdca68b103af72d15ec82d19",
+  "translation_source_sha256": "e40619768b6a873fe69a31bf057617b45bfc0b29a2c386c5b048b3a01716a562",
   "service_area": {
     "local_text": "Ofrecemos servicios presenciales de accesibilidad y tecnología de asistencia en San Francisco, Oakland, Berkeley, Vallejo y el condado de Marin.",
     "remote_text": "Nuestros servicios remotos están disponibles en toda California y fuera del estado.",
@@ -323,6 +323,82 @@
             "name": "American Council of the Blind",
             "url": "https://www.acb.org/",
             "note": "Organización nacional de membresía y defensa de derechos de personas ciegas y con discapacidad visual, con filiales y capítulos en todo el país."
+          },
+          {
+            "name": "Disability Rights California",
+            "url": "https://www.disabilityrightsca.org",
+            "note": "La organización de protección y defensa de derechos designada por el gobierno federal en California, con recursos de autodefensa y ayuda para personas con discapacidades."
+          }
+        ]
+      },
+      {
+        "id": "ada-and-accessibility-compliance",
+        "title": "Cumplimiento de la ADA y accesibilidad",
+        "items": [
+          {
+            "name": "ADA.gov",
+            "url": "https://www.ada.gov",
+            "note": "Guía del Departamento de Justicia de EE. UU. sobre los derechos y responsabilidades bajo la ADA, cómo presentar una queja y dónde hacer preguntas."
+          },
+          {
+            "name": "ADA.gov: Gobiernos estatales y locales",
+            "url": "https://www.ada.gov/topics/title-ii/",
+            "note": "Un punto de partida para coordinadores de la ADA sobre el acceso a programas y servicios públicos, más allá de los sitios web y las aplicaciones."
+          },
+          {
+            "name": "ADA.gov: La accesibilidad web y la ADA",
+            "url": "https://www.ada.gov/resources/web-guidance/",
+            "note": "Guía del Departamento de Justicia sobre accesibilidad web para negocios abiertos al público y para gobiernos estatales y locales."
+          },
+          {
+            "name": "Regla de la ADA Título II sobre web y aplicaciones móviles: hoja informativa",
+            "url": "https://www.ada.gov/resources/2024-03-08-web-rule/",
+            "note": "Resumen del Departamento de Justicia de los requisitos WCAG 2.1 Nivel AA, las excepciones y las fechas de cumplimiento para sitios web y aplicaciones móviles de gobiernos estatales y locales."
+          },
+          {
+            "name": "Red Nacional de la ADA (ADA National Network)",
+            "url": "https://adata.org",
+            "note": "Información, capacitación y orientación confidencial gratuitas sobre la ADA, de una red de centros regionales financiada por el gobierno federal."
+          },
+          {
+            "name": "Centro ADA del Pacífico",
+            "url": "https://adata.org/region/pacific-ada-center/",
+            "note": "El centro regional de la Red Nacional de la ADA que sirve a California, con capacitación y asistencia técnica sobre la ADA."
+          },
+          {
+            "name": "Junta de Acceso de EE. UU.: Estándares de Accesibilidad de la ADA",
+            "url": "https://www.access-board.gov/ada/",
+            "note": "Estándares de accesibilidad para edificios e instalaciones, con guías y asistencia técnica de la Junta de Acceso de EE. UU."
+          },
+          {
+            "name": "Section508.gov",
+            "url": "https://www.section508.gov",
+            "note": "Guía federal sobre cómo adquirir, desarrollar y probar tecnología y contenido digital accesibles bajo la Sección 508."
+          },
+          {
+            "name": "EEOC: Recursos sobre discapacidad",
+            "url": "https://www.eeoc.gov/eeoc-disability-related-resources",
+            "note": "Guía federal sobre discriminación por discapacidad y ajustes razonables en el trabajo, de la Comisión para la Igualdad de Oportunidades en el Empleo de EE. UU."
+          },
+          {
+            "name": "Departamento de Derechos Civiles de California: Discriminación por discapacidad",
+            "url": "https://calcivilrights.ca.gov/peoplewithdisabilities/",
+            "note": "Guía de California sobre discriminación por discapacidad, incluidos los ajustes razonables en el trabajo y la igualdad de acceso a negocios y servicios."
+          },
+          {
+            "name": "Comisión de Acceso para Personas con Discapacidad de California",
+            "url": "https://www.dgs.ca.gov/CCDA/Resources/Page-Content/California-Commission-on-Disability-Access-Resources-List-Folder/Disability-Access-Compliance-Resources",
+            "note": "Recursos de California sobre acceso físico a edificios e instalaciones, con enlaces al programa estatal de Especialistas Certificados en Acceso (CASp)."
+          },
+          {
+            "name": "Departamento de Tecnología de California: Accesibilidad de TI",
+            "url": "https://www.cdt.ca.gov/policy/simm/simm-25/",
+            "note": "La guía estatal de accesibilidad de tecnología de la información y los recursos de certificación de sitios web para agencias y entidades del estado de California."
+          },
+          {
+            "name": "W3C: Pautas de Accesibilidad para el Contenido Web (WCAG)",
+            "url": "https://www.w3.org/WAI/standards-guidelines/wcag/",
+            "note": "La fuente original de las WCAG, los estándares técnicos para hacer accesible el contenido web."
           }
         ]
       },
